@@ -1,0 +1,3 @@
+[tools]
+"dotnet:fantomas" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['fantomas']['version'] }}"
+"dotnet:husky" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['husky']['version'] }}"
